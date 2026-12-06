@@ -22,6 +22,26 @@
 > [!NOTE]
 > Every link here was checked with a real HTTP request before it was added, and CI re-checks them.
 
+## Overview / نظرة عامة
+
+An index, not a tool: each section lists repositories, templates, skills and tools that were opened and checked link by link before being added. Nothing here is installed.
+
+| You want to | Open |
+| ----------- | ---- |
+| Write a Typst document from a template | section 1 |
+| Make an agent write Typst correctly | section 2 |
+| Write and review academic prose | section 3 |
+| Search and review literature | section 4 |
+| Pick from other curated indexes | section 5 |
+
+## Install / التثبيت
+
+Nothing to install. This repository is text: read it here or clone it.
+
+```bash
+git clone https://github.com/S3EDV1/academic-toolkit.git
+```
+
 ## 🧭 How it works
 
 ```mermaid
@@ -31,7 +51,7 @@ flowchart LR
   C --> D[index]
 ```
 
-## طريقة الاستخدام
+## Usage / طريقة الاستخدام
 
 - 🧩 **قالب** — بتنزله (أو تعمل Use this template) وتنسخ منه ملفاتك. مش بيتثبت.
 - 🛠️ **مهارات للوكيل** — ملفات مهارات بتنقلها لمجلد `skills` عند الوكيل اللي بتستخدمه (Claude Code / Codex / Cursor...). بتخلي الوكيل يعرف يعمل الحاجة صح.
@@ -104,6 +124,23 @@ flowchart LR
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
 
+
+## Project structure / بنية المستودع
+
+```text
+academic-toolkit/
+├── .editorconfig
+├── .github/
+├── .gitignore
+├── .pre-commit-config.yaml
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── assets/
+```
 
 ## 🗺 Roadmap
 
