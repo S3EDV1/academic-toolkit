@@ -124,7 +124,6 @@ flowchart LR
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
 
-
 ## Project structure / بنية المستودع
 
 ```text

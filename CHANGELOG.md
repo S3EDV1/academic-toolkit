@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Trimmed the repository to its project type (`index`): removed files that only apply to code projects.
+
 ### Added
 
 - Repository structure, community files and a changelog, following the standard in
