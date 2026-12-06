@@ -6,7 +6,6 @@
 
 [![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=for-the-badge&label=license)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](https://github.com/S3EDV1/academic-toolkit/commits)
-
 ![Typst](https://img.shields.io/badge/index-Typst-239dad?style=for-the-badge)
 
 [Overview](#-overview) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
