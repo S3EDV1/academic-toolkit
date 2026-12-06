@@ -8,7 +8,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](https://github.com/S3EDV1/academic-toolkit/commits)
 ![Typst](https://img.shields.io/badge/index-Typst-239dad?style=for-the-badge)
 
-[Overview](#overview--نظرة-عامة) • [Install](#install--التثبيت) • [Usage](#usage--طريقة-الاستخدام) • [Structure](#-project-structure) • [Contributing](#-contributing)
+[Overview](#overview--نظرة-عامة) • [Install](#install--التثبيت) • [Usage](#usage--طريقة-الاستخدام) • [Structure](#project-structure) • [Contributing](#contributing)
 
 </div>
 
@@ -41,7 +41,7 @@ Nothing to install. This repository is text: read it here or clone it.
 git clone https://github.com/S3EDV1/academic-toolkit.git
 ```
 
-## 🧭 How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -127,26 +127,17 @@ flowchart LR
 
 ```text
 academic-toolkit/
-├── .editorconfig
-├── .github/
+├── .github/workflows/links.yml
 ├── .gitignore
-├── .pre-commit-config.yaml
-├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
-├── SECURITY.md
-├── assets/
+└── assets/
 ```
-
-## 🗺 Roadmap
-
-New entries are added once a link has been checked and the content fits a section. The list has no version numbers, so there is no changelog: the commit history is the record.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security
-reports go through [SECURITY.md](SECURITY.md), never a public issue.
+Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. A link belongs here if it is free to read, actually works, and is not a top-ten list.
 
 ## License
 
