@@ -4,10 +4,8 @@
 
 # academic-toolkit
 
-**A curated index of Typst templates, agent skills and tools for academic work, verified link by link.**
-
 [![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=for-the-badge&label=license)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](../../commits)
+[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](https://github.com/S3EDV1/academic-toolkit/commits)
 
 ![Typst](https://img.shields.io/badge/index-Typst-239dad?style=for-the-badge)
 
@@ -15,16 +13,18 @@
 
 </div>
 
-الريبوهات اللي عملتها ستار محفوظة كلها في حسابك، والريبو ده مجرد فهرس بيجمعها في مكان واحد ويقول كل واحد بيعمل إيه وإزاي تستخدمه.
-
-الهدف: تلخص موادك وأبحاثك بـ **Typst** وتطلع PDF شكله حلو.
-
 > [!NOTE]
 > Every link here was opened and checked before it was added. There is no automated re-check yet, so a dead link can appear over time; open an issue when you find one.
 
 ## Overview / نظرة عامة
 
 An index, not a tool: each section lists repositories, templates, skills and tools that were opened and checked link by link before being added. Nothing here is installed.
+
+**بالعربي**
+
+الريبوهات اللي عملتها ستار محفوظة في حسابك. الريبو ده فهرس بيجمعها في مكان واحد، ويقول كل واحد بيعمل إيه وإزاي تستخدمه.
+
+الهدف: تلخّص موادك وأبحاثك بـ `Typst` وتطلّع `PDF` شكله حلو.
 
 | You want to | Open |
 | ----------- | ---- |
