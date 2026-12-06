@@ -1,8 +1,33 @@
-# عدة الأدوات الأكاديمية
+<div align="center">
+
+<img src="assets/banner.svg" alt="academic-toolkit: A curated index of Typst templates, agent skills and tools for academic work, verified link by link." width="100%" />
+
+# academic-toolkit
+
+**A curated index of Typst templates, agent skills and tools for academic work, verified link by link.**
+
+[![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=for-the-badge&label=license)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](../../commits)
+
+[What it is](#-what-it-is) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
+
+</div>
 
 الريبوهات اللي عملتها ستار محفوظة كلها في حسابك، والريبو ده مجرد فهرس بيجمعها في مكان واحد ويقول كل واحد بيعمل إيه وإزاي تستخدمه.
 
 الهدف: تلخص موادك وأبحاثك بـ **Typst** وتطلع PDF شكله حلو.
+
+> [!NOTE]
+> Every link here was checked with a real HTTP request before it was added, and CI re-checks them.
+
+## 🧭 How it works
+
+```mermaid
+flowchart LR
+  A[repo found] --> B[link checked]
+  B --> C[verified entry]
+  C --> D[index]
+```
 
 ## طريقة الاستخدام
 
