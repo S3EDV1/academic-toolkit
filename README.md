@@ -4,7 +4,7 @@
 
 # academic-toolkit
 
-[![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=flat)](LICENSE) [![Type](https://img.shields.io/badge/type-index-4f8cff?style=flat)](README.md) [![Links](https://img.shields.io/github/actions/workflow/status/S3EDV1/academic-toolkit/links.yml?style=flat&label=links)](https://github.com/S3EDV1/academic-toolkit/actions/workflows/links.yml) [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=flat)](https://github.com/S3EDV1/academic-toolkit/commits/main)
+[![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=flat)](LICENSE) [![Index](https://img.shields.io/badge/index-4f8cff?style=flat)](README.md) [![Links](https://img.shields.io/github/actions/workflow/status/S3EDV1/academic-toolkit/links.yml?style=flat&label=links)](https://github.com/S3EDV1/academic-toolkit/actions/workflows/links.yml) [![Commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=flat&label=commit)](https://github.com/S3EDV1/academic-toolkit/commits/main)
 
 [Overview](#overview--نظرة-عامة) • [Install](#install--التثبيت) • [Usage](#usage--طريقة-الاستخدام) • [Structure](#project-structure) • [Contributing](#contributing)
 
