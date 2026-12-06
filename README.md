@@ -13,7 +13,7 @@
 </div>
 
 > [!NOTE]
-> Every link here was opened and checked before it was added, and each entry started as a repository that was found, had its link checked, and only then went into the index. A GitHub Actions workflow re-checks the links in this README on every push and every Monday, so a link that dies later shows up as a failing build. Open an issue when you find one anyway.
+> Every link here was opened and checked before it was added, and each entry started as a repository that was found, had its link checked, and only then went into the index. A GitHub Actions workflow re-checks the links in this README on every push and every Monday, so a link that dies later shows up as a failing build. If you spot a dead one before the workflow does, a pull request that replaces it is the fastest fix.
 
 ## Overview / نظرة عامة
 
@@ -161,7 +161,8 @@ See [LICENSE](LICENSE).
 
 ## Maintenance
 
-Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Issues are
-triaged weekly.
+Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Pull requests
+are reviewed weekly; this repository does not take issues, so a correction
+travels as a pull request.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

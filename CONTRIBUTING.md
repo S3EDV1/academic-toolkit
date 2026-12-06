@@ -5,8 +5,8 @@ Thanks for looking. This repository follows the standard in
 
 ## Before you start
 
-- Open an issue before a large change.
-- One pull request, one idea.
+- One pull request, one idea. This repository does not take issues, so the
+  pull request is also where a large change gets discussed first.
 - Do not commit secrets. A pre-commit hook with `gitleaks` is configured in
   `.pre-commit-config.yaml`; install it with `pip install pre-commit && pre-commit install`.
 
