@@ -1,5 +1,3 @@
-<a id="readme-top"></a>
-
 <div align="center">
 
 <img src="assets/banner.svg" alt="academic-toolkit: A curated index of Typst templates, agent skills and tools for academic work, verified link by link." width="100%" />
@@ -33,8 +31,6 @@ An index, not a tool: each section lists repositories, templates, skills and too
 | Search and review literature | section 4 |
 | Pick from other curated indexes | section 5 |
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Install / التثبيت
 
 Nothing to install. This repository is text: read it here or clone it.
@@ -42,8 +38,6 @@ Nothing to install. This repository is text: read it here or clone it.
 ```bash
 git clone https://github.com/S3EDV1/academic-toolkit.git
 ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Usage / طريقة الاستخدام
 
@@ -53,8 +47,6 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 - 📚 **فهرس** — قائمة بتنقّي منها، مفيش حاجة تتثبت.
 
 ---
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## 1. Typst نفسها والقوالب
 
@@ -67,14 +59,10 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 **[BeitianMa/typst-lecture-notes](https://github.com/BeitianMa/typst-lecture-notes)** 🧩
 قالب محاضرات بيعمل غلاف وفهرس لوحده، وبيديك بلوكات جاهزة (تعريف، نظرية، نتيجة) ومراجع سريعة بينهم. مناسب لمادة بتتراكم محاضراتها.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## 2. مهارات تخلي الوكيل يكتب Typst صح
 
 **[apcamargo/typst-skills](https://github.com/apcamargo/typst-skills)** 🛠️
 مهارتين للوكيل: واحدة لكتابة مستندات Typst، وواحدة لعمل سلايدات بـ Touying. جواها نسخة محلية من توثيق Typst، فالوكيل بيرجع لها بدل ما يخمن الصيغة. انقل المجلدات لمجلد `skills` عند الوكيل.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## 3. الكتابة الأكاديمية والمراجعة
 
@@ -89,8 +77,6 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 
 **[Zhangyanbo/vibe-paper-writing](https://github.com/Zhangyanbo/vibe-paper-writing)** 🛠️
 مهارة بتاخد كلامك العادي (شات، إيميلات، ملاحظات) وتحوله لكلام أكاديمي في ورقة LaTeX، وبتراجع الورقة وتترجمها بعد كل تعديل عشان متطلعش PDF مكسور.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## 4. البحث ومراجعة الأدبيات
 
@@ -112,8 +98,6 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 **[K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer)** ⚙️
 أداة بحث وكتابة بتطلع مسودة ورقة أو تقرير أو بوستر أو مقترح منحة، مع بحث حقيقي ومراجع بتتأكد منها. بتتثبت بـ `pip install scientific-writer` أو كـ plugin لكلود كود، ومحتاجة مفاتيح API و LaTeX عشان تطلع PDF.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## 5. فهارس تختار منها
 
 **[O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills)** 📚
@@ -121,16 +105,12 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 
 ---
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## من أين أبدأ
 
 1. **الشكل واللغة:** typst/typst عشان تفهم اللغة، وبعدها انسخ قالب (Favo02 أو BeitianMa) على طول.
 2. **لو هتخلي وكيل يكتب لك Typst:** ضيف apcamargo/typst-skills الأول، لأن أكتر مشكلة هي الوكيل يخمن صيغة غلط.
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Project structure / بنية المستودع
 
@@ -145,24 +125,16 @@ academic-toolkit/
 └── assets/
 ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. A link belongs here if it is free to read, actually works, and is not a top-ten list.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## License
 
 See [LICENSE](LICENSE).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Maintenance
 
 Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Pull requests
 are reviewed weekly; this repository does not take issues, so a correction
 travels as a pull request.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
