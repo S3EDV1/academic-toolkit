@@ -9,7 +9,9 @@
 [![License](https://img.shields.io/github/license/S3EDV1/academic-toolkit?style=for-the-badge&label=license)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/academic-toolkit?style=for-the-badge)](../../commits)
 
-[What it is](#-what-it-is) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
+![Typst](https://img.shields.io/badge/index-Typst-239dad?style=for-the-badge)
+
+[Overview](#-overview) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
 
 </div>
 
@@ -102,6 +104,10 @@ flowchart LR
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
 
+
+## 🗺 Roadmap
+
+New entries are added once a link has been checked and the content fits a section; `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md) holds them until the next version.
 
 ## Contributing
 
