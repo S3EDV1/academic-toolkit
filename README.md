@@ -20,7 +20,7 @@
 الهدف: تلخص موادك وأبحاثك بـ **Typst** وتطلع PDF شكله حلو.
 
 > [!NOTE]
-> Every link here was checked with a real HTTP request before it was added, and CI re-checks them.
+> Every link here was opened and checked before it was added. There is no automated re-check yet, so a dead link can appear over time; open an issue when you find one.
 
 ## Overview / نظرة عامة
 
