@@ -131,7 +131,6 @@ academic-toolkit/
 ├── .github/
 ├── .gitignore
 ├── .pre-commit-config.yaml
-├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
@@ -142,7 +141,7 @@ academic-toolkit/
 
 ## 🗺 Roadmap
 
-New entries are added once a link has been checked and the content fits a section; `[Unreleased]` in [CHANGELOG.md](CHANGELOG.md) holds them until the next version.
+New entries are added once a link has been checked and the content fits a section. The list has no version numbers, so there is no changelog: the commit history is the record.
 
 ## Contributing
 
