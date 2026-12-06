@@ -76,3 +76,18 @@
 2. **لو هتخلي وكيل يكتب لك Typst:** ضيف apcamargo/typst-skills الأول، لأن أكتر مشكلة هي الوكيل يخمن صيغة غلط.
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
+
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security
+reports go through [SECURITY.md](SECURITY.md), never a public issue.
+
+## License
+
+See [LICENSE](LICENSE).
+
+## Maintenance
+
+Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Issues are
+triaged weekly.
