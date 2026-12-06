@@ -11,7 +11,7 @@
 </div>
 
 > [!NOTE]
-> Every link here was opened and checked before it was added, and each entry started as a repository that was found, had its link checked, and only then went into the index. There is no automated re-check yet, so a dead link can appear over time; open an issue when you find one.
+> Every link here was opened and checked before it was added, and each entry started as a repository that was found, had its link checked, and only then went into the index. A GitHub Actions workflow re-checks the links in this README on every push and every Monday, so a link that dies later shows up as a failing build. Open an issue when you find one anyway.
 
 ## Overview / نظرة عامة
 
@@ -116,6 +116,7 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 
 ```text
 academic-toolkit/
+├── .editorconfig
 ├── .github/workflows/links.yml
 ├── .gitignore
 ├── CONTRIBUTING.md
