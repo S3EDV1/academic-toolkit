@@ -17,7 +17,7 @@
 
 An index, not a tool: each section lists repositories, templates, skills and tools that were opened and checked link by link before being added. Nothing here is installed.
 
-**بالعربي**
+### بالعربي
 
 الريبوهات اللي عملتها ستار محفوظة في حسابك. الريبو ده فهرس بيجمعها في مكان واحد، ويقول كل واحد بيعمل إيه وإزاي تستخدمه.
 
@@ -111,6 +111,8 @@ git clone https://github.com/S3EDV1/academic-toolkit.git
 2. **لو هتخلي وكيل يكتب لك Typst:** ضيف apcamargo/typst-skills الأول، لأن أكتر مشكلة هي الوكيل يخمن صيغة غلط.
 3. **لتحسين ورقة كتبتها:** bahayonghang/academic-writing-skills (بتشتغل على Typst).
 4. **للبحث:** Weizhena/Deep-Research-skills للبحث السريع، أو KalarisLabs/LeonChaoX لو عايز مكتبة كبيرة تختار منها.
+
+<a id="project-structure"></a>
 
 ## Project structure / بنية المستودع
 
