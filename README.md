@@ -13,7 +13,7 @@
 </div>
 
 > [!NOTE]
-> Every link here was opened and checked before it was added. There is no automated re-check yet, so a dead link can appear over time; open an issue when you find one.
+> Every link here was opened and checked before it was added, and each entry started as a repository that was found, had its link checked, and only then went into the index. There is no automated re-check yet, so a dead link can appear over time; open an issue when you find one.
 
 ## Overview / نظرة عامة
 
@@ -39,15 +39,6 @@ Nothing to install. This repository is text: read it here or clone it.
 
 ```bash
 git clone https://github.com/S3EDV1/academic-toolkit.git
-```
-
-## How it works
-
-```mermaid
-flowchart LR
-  A[repo found] --> B[link checked]
-  B --> C[verified entry]
-  C --> D[index]
 ```
 
 ## Usage / طريقة الاستخدام
